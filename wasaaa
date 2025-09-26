@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Free Fire - Cuentas en Venta</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0d0d0d;
+            color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #ff2d55;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+        .contenedor {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+        .producto {
+            background-color: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 8px;
+            margin: 15px;
+            padding: 15px;
+            width: 280px;
+            text-align: center;
+        }
+        .producto img {
+            width: 100%;
+            border-radius: 5px;
+        }
+        .producto h2 {
+            font-size: 1.2em;
+            margin: 10px 0;
+        }
+        .producto p {
+            font-size: 0.95em;
+            color: #ccc;
+        }
+        .precio {
+            color: #00ff88;
+            font-size: 1.1em;
+            margin: 10px 0;
+        }
+        .boton {
+            background-color: #ff2d55;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .boton:hover {
+            background-color: #e0264c;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🔥 Tienda Free Fire 🔥</h1>
+    <p>Compra cuentas exclusivas, baratas y seguras</p>
+</header>
+
+<div class="contenedor">
+    <div class="producto">
+        <img src="https://i.imgur.com/UJ7Qy9h.jpg" alt="Cuenta Free Fire 1">
+        <h2>Cuenta Épica</h2>
+        <p>Incluye personajes raros, pases élite y skins legendarias.</p>
+        <p class="precio">$15 USD</p>
+        <a href="#" class="boton">Comprar</a>
+    </div>
+    <div class="producto">
+        <img src="https://i.imgur.com/04sC9vA.jpg" alt="Cuenta Free Fire 2">
+        <h2>Cuenta Pro</h2>
+        <p>Nivel alto, muchas armas evolutivas y diamantes incluidos.</p>
+        <p class="precio">$25 USD</p>
+        <a href="#" class="boton">Comprar</a>
+    </div>
+    <div class="producto">
+        <img src="https://i.imgur.com/mN7Gdn7.jpg" alt="Cuenta Free Fire 3">
+        <h2>Cuenta Básica</h2>
+        <p>Perfecta para empezar, con algunos pases élite.</p>
+        <p class="precio">$7 USD</p>
+        <a href="#" class="boton">Comprar</a>
+    </div>
+</div>
+
+</body>
+</html>
